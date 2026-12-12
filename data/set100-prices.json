@@ -1,6 +1,6 @@
 {
   "source": "Yahoo Finance unofficial test source",
-  "fetched_at_utc": "2026-12-11T04:47:09.459323+00:00",
+  "fetched_at_utc": "2026-12-12T04:32:09.461708+00:00",
   "symbols_requested": [
     "ADVANC.BK",
     "AOT.BK",
@@ -504,7 +504,7 @@
       },
       {
         "date": "2026-12-11",
-        "close": 329.0
+        "close": 328.0
       }
     ],
     "AOT.BK": [
@@ -1500,7 +1500,7 @@
       },
       {
         "date": "2026-12-11",
-        "close": 180.0
+        "close": 179.0
       }
     ],
     "CPALL.BK": [
@@ -2496,7 +2496,7 @@
       },
       {
         "date": "2026-12-11",
-        "close": 38.2
+        "close": 37.8
       }
     ]
   },
